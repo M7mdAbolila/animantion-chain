@@ -1,16 +1,31 @@
 # animantion_chain
 
-A new Flutter project.
+## Loading Dots Animation
 
-## Getting Started
+A simple Flutter widget that displays a **loading indicator with 3 animated dots**.  
+Each dot **scales** and **fades** in sequence using `AnimationController`, `Tween`, and smooth curves for a modern loading effect.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Features
+- 🔄 Continuous looping animation  
+- 🎨 Smooth scaling and fading effects  
+- ⚡ Uses `AnimationController` with proper disposal  
+- 🟦 Customizable dots (color, size, spacing)  
+- 📱 Works on all Flutter platforms  
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📸 Demo
+https://github.com/user-attachments/assets/1d664ebc-9bc4-47b2-985d-d1da6baefd10
+
+---
+## 🛠️ How It Works
+1. An `AnimationController` runs a 2-second loop.
+2. Each dot has:
+   - A **scale animation** (`Tween<double>(0.5 → 1.2)`)
+   - An **opacity animation** (`Tween<double>(0.3 → 1.0)`)
+3. `Interval` staggers the animations, so the dots animate sequentially.
+4. `AnimatedBuilder` rebuilds the dots smoothly on every frame.
+
+---
